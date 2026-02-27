@@ -1,4 +1,4 @@
-## 👋 Hey there, I’m Anurag — glad you’re here!
+##  Hey there, I’m Anurag — glad you’re here!
 
 Welcome to my space on GitHub.
 
@@ -6,9 +6,9 @@ I’m passionate about working with data, building strong analytical thinking, a
 
 Here, you’ll find:
 
-- 📊 Data analysis projects built using Excel, SQL, Python, and Power BI  
-- 📚 Concepts and techniques I’m mastering along my journey  
-- 🚀 Practical problem-solving approaches focused on business insights  
+-  Data analysis projects built using Excel, SQL, Python, and Power BI  
+-  Concepts and techniques I’m mastering along my journey  
+-  Practical problem-solving approaches focused on business insights  
 
 I believe data is more than numbers — it tells a story. My goal is to analyze that story clearly and present it through meaningful reports and visualizations.
 
